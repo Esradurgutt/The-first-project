@@ -1,0 +1,15 @@
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\bin\Debug\net9.0\GuessGame.exe
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\bin\Debug\net9.0\GuessGame.deps.json
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\bin\Debug\net9.0\GuessGame.runtimeconfig.json
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\bin\Debug\net9.0\GuessGame.dll
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\bin\Debug\net9.0\GuessGame.pdb
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.AssemblyInfoInputs.cache
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.AssemblyInfo.cs
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.csproj.CoreCompileInputs.cache
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.sourcelink.json
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.dll
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\refint\GuessGame.dll
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.pdb
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\GuessGame.genruntimeconfig.cache
+C:\Users\Esra\Desktop\c#\The-first-project\GuessGame\obj\Debug\net9.0\ref\GuessGame.dll

@@ -1,27 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\esrad\\Desktop\\c#\\1\\1.csproj": {}
+    "C:\\Users\\Esra\\Desktop\\c#\\The-first-project\\1\\1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\esrad\\Desktop\\c#\\1\\1.csproj": {
+    "C:\\Users\\Esra\\Desktop\\c#\\The-first-project\\1\\1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\esrad\\Desktop\\c#\\1\\1.csproj",
+        "projectUniqueName": "C:\\Users\\Esra\\Desktop\\c#\\The-first-project\\1\\1.csproj",
         "projectName": "1",
-        "projectPath": "C:\\Users\\esrad\\Desktop\\c#\\1\\1.csproj",
-        "packagesPath": "C:\\Users\\esrad\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\esrad\\Desktop\\c#\\1\\obj\\",
+        "projectPath": "C:\\Users\\Esra\\Desktop\\c#\\The-first-project\\1\\1.csproj",
+        "packagesPath": "C:\\Users\\Esra\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Esra\\Desktop\\c#\\The-first-project\\1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\esrad\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\Esra\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -66,12 +64,30 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
